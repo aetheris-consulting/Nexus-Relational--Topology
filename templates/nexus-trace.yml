@@ -1,0 +1,74 @@
+# Nexus Relational Trace — template
+# Keep candidate edges distinct from validated relations.
+# Never place secrets or restricted raw data in a public repository.
+
+trace_id: ""
+created_at: ""
+operator_or_system: ""
+system_version: ""
+
+focal_question: ""
+purpose: ""
+scope_boundary: ""
+time_horizon: ""
+authority_basis: ""
+consequence_level: "unknown"
+source_record_id: "" # Optional link to a D2L discovery record
+
+evidence_boundary:
+  sources_inspected: []
+  sources_unavailable: []
+  date_cutoff: ""
+  limitations: []
+
+nodes:
+  - node_id: ""
+    node_type: "observation" # actor | event | observation | claim | method | workflow | constraint | authority | unknown
+    label: ""
+    description: ""
+    provenance_refs: []
+    d2l_state: "dark" # dark | grey | light | not_assessed
+    state_rationale: ""
+    notes: []
+
+edges:
+  - edge_id: ""
+    from_node: ""
+    to_node: ""
+    relation_type: "dependency"
+    # observed_association | dependency | mechanism_hypothesis | causal_claim |
+    # constraint | authority | boundary | feedback | provenance | contradiction | other
+    direction: "directed" # directed | bidirectional | temporal
+    time_scope: ""
+    evidence_refs: []
+    status: "candidate" # candidate | supported_within_scope | contradicted | unresolved
+    confidence_rationale: ""
+    alternative_interpretations: []
+    limitations: []
+
+candidate_origins: []
+downstream_paths: []
+feedback_loops: []
+assumptions: []
+constraints: []
+contradictions: []
+unknowns: []
+evidence_requests: []
+
+reabstraction:
+  proposed_pattern: ""
+  source_context_refs: []
+  transfer_conditions: []
+  local_exceptions: []
+  status: "candidate"
+
+review:
+  human_review_required: true
+  reviewer_role: ""
+  reason: ""
+
+endpoint: "preserved_unknown"
+# candidate_structure_for_review | supported_relation_within_scope |
+# competing_explanations_preserved | needs_discriminating_evidence |
+# recurse_to_assumption | forked_tracks | known_boundary_or_ceiling |
+# preserved_unknown | human_review_required | no_commit_recommended
