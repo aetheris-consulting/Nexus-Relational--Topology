@@ -1,0 +1,18 @@
+# Nexus Investigation Track — template
+track_id: ""
+trace_id: ""
+track_name: ""
+hypothesis_or_explanation: ""
+purpose: ""
+assumptions_tested: []
+nodes_and_edges_that_differ: []
+supporting_evidence_refs: []
+counterevidence_refs: []
+discriminating_evidence_needed: []
+validation_method: ""
+hard_constraints: []
+d2l_state: "grey" # dark | grey | light
+stop_condition: ""
+decision_impact: ""
+review_required: true
+endpoint: "needs_discriminating_evidence"
